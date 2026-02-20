@@ -1,0 +1,7 @@
+pdfplumber
+faiss-cpu
+numpy
+ollama
+torch
+sentence-transformers
+streamlit

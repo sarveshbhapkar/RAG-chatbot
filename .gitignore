@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+vector.index
+chunks.pkl
+chat_history.json
