@@ -6,7 +6,7 @@ import uuid
 from datetime import datetime
 import base64
 
-st.set_page_config(page_title="TK's RAG Chatbot", page_icon="logo/tk_Primary_Logo_RGB_white_600dpi.png", layout="wide")
+st.set_page_config(page_title="TK GPT", page_icon="logo/tk_Primary_Logo_RGB_white_600dpi.png", layout="wide")
 
 HISTORY_FILE = "chat_history.json"
 
@@ -137,12 +137,12 @@ with st.sidebar:
                         box-shadow: 0 4px 6px rgba(0,0,0,0.3);'>
                 <img src='data:image/png;base64,{logo_b64}' style='width: 50px; height: auto;'>
                 <div style='color: #ffffff; font-weight: 700; font-size: 1.1rem; letter-spacing: 0.5px; line-height: 1.2;'>
-                    TK'S RAG<br>CHATBOT
+                    TK GPT<br>
                 </div>
             </div>
         """, unsafe_allow_html=True)
     except Exception:
-        st.markdown("<h3 style='color: #3b82f6;'>TK'S RAG CHATBOT</h3>", unsafe_allow_html=True)
+        st.markdown("<h3 style='color: #3b82f6;'>TK GPT</h3>", unsafe_allow_html=True)
 
     if st.button("＋ New chat", use_container_width=True, help="Start a fresh conversation", key="global_new_chat"):
         new_id = str(uuid.uuid4())
